@@ -90,6 +90,8 @@ export default function Inventory() {
         </select>
       </div>
 
+      <Link className="btn ghost" to="exportar" style={{ width: '100%', marginBottom: 10 }}>📤 Carga masiva · exportar products.json</Link>
+
       <div className="chips">
         <button className={`chip ${!tag ? 'on' : ''}`} onClick={() => setTag('')}>Todos los segmentos</button>
         {tags.map((t) => (
